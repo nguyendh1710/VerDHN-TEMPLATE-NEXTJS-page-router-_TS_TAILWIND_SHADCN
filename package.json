@@ -1,0 +1,29 @@
+{
+  "name": "clerk-next-app-pages",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@clerk/nextjs": "^4.29.3",
+    "@radix-ui/react-slot": "^1.2.3",
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "autoprefixer": "^10",
+    "class-variance-authority": "^0.7.1",
+    "classnames": "^2.3.2",
+    "lucide-react": "^0.528.0",
+    "next": "13.5.6",
+    "postcss": "^8",
+    "react": "^18",
+    "react-dom": "^18",
+    "tailwind-merge": "^3.3.1",
+    "tailwindcss": "^3",
+    "typescript": "^5"
+  }
+}
